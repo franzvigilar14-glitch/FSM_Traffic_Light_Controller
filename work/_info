@@ -1,0 +1,149 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/FSM_Demo/FSM_Traffic_Light_Controller/ew_lights
+vbcd_7seg
+Z0 !s110 1781780574
+!i10b 1
+!s100 7QW7mgk8LP8@iGakPhl1_1
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IaL;nz<?C;L[zHRPN?NLH@0
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+Z3 dC:/FSM_Demo/FSM_Traffic_Light_Controller
+w1781778087
+8C:\FSM_Demo\FSM_Traffic_Light_Controller\bcd_7seg.v
+FC:\FSM_Demo\FSM_Traffic_Light_Controller\bcd_7seg.v
+!i122 68
+L0 14 22
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1781780573.000000
+!s107 C:\FSM_Demo\FSM_Traffic_Light_Controller\bcd_7seg.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:\FSM_Demo\FSM_Traffic_Light_Controller\bcd_7seg.v|
+!i113 1
+Z6 o-work work
+Z7 tCvgOpt 0
+vclk_div
+R0
+!i10b 1
+!s100 kWacf8Z0CUln2F_7L97bi3
+R1
+I4;e4CL70`Zm>8iN30>@o^3
+R2
+R3
+w1781780571
+8C:\FSM_Demo\FSM_Traffic_Light_Controller\clk_div.v
+FC:\FSM_Demo\FSM_Traffic_Light_Controller\clk_div.v
+!i122 69
+L0 17 27
+R4
+r1
+!s85 0
+31
+Z8 !s108 1781780574.000000
+!s107 C:\FSM_Demo\FSM_Traffic_Light_Controller\clk_div.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:\FSM_Demo\FSM_Traffic_Light_Controller\clk_div.v|
+!i113 1
+R6
+R7
+vew_lights
+R0
+!i10b 1
+!s100 QSB49W7TM?T2OP1iIdh2V0
+R1
+Idi3ak>Ea<W=bcokP6fb]X2
+R2
+R3
+w1781780496
+8C:\FSM_Demo\FSM_Traffic_Light_Controller\ew_lights.v
+FC:\FSM_Demo\FSM_Traffic_Light_Controller\ew_lights.v
+!i122 70
+L0 1 92
+R4
+r1
+!s85 0
+31
+R8
+!s107 C:\FSM_Demo\FSM_Traffic_Light_Controller\ew_lights.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:\FSM_Demo\FSM_Traffic_Light_Controller\ew_lights.v|
+!i113 1
+R6
+R7
+vns_lights
+R0
+!i10b 1
+!s100 S<WVY1O;RSlkE8OaJNI[G0
+R1
+IH;o7^]3P4<[nO64ZMQ=^:1
+R2
+R3
+w1781780500
+8C:\FSM_Demo\FSM_Traffic_Light_Controller\ns_lights.v
+FC:\FSM_Demo\FSM_Traffic_Light_Controller\ns_lights.v
+!i122 71
+L0 1 95
+R4
+r1
+!s85 0
+31
+R8
+!s107 C:\FSM_Demo\FSM_Traffic_Light_Controller\ns_lights.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:\FSM_Demo\FSM_Traffic_Light_Controller\ns_lights.v|
+!i113 1
+R6
+R7
+vtestbench
+Z9 !s110 1781780573
+!i10b 1
+!s100 G_Ll1;Db4KME8jmHHdfaJ1
+R1
+I<]YGf6`mL84hPcWHRTz:`3
+R2
+R3
+w1781779995
+8C:\FSM_Demo\FSM_Traffic_Light_Controller\testbench.v
+FC:\FSM_Demo\FSM_Traffic_Light_Controller\testbench.v
+!i122 67
+L0 2 41
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:\FSM_Demo\FSM_Traffic_Light_Controller\testbench.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:\FSM_Demo\FSM_Traffic_Light_Controller\testbench.v|
+!i113 1
+R6
+R7
+vtop_traffic_light
+R9
+!i10b 1
+!s100 EaO<G[iE2[jLe9PE2DSnJ0
+R1
+I50YzSMh82j;7J73730]?C0
+R2
+R3
+w1781779378
+8C:\FSM_Demo\FSM_Traffic_Light_Controller\top_traffic_light.v
+FC:\FSM_Demo\FSM_Traffic_Light_Controller\top_traffic_light.v
+!i122 66
+L0 2 62
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:\FSM_Demo\FSM_Traffic_Light_Controller\top_traffic_light.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:\FSM_Demo\FSM_Traffic_Light_Controller\top_traffic_light.v|
+!i113 1
+R6
+R7

@@ -1,0 +1,103 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/FSM_Demo/FSM_Timer_leds
+vbcd_7seg
+Z0 !s110 1781760379
+!i10b 1
+!s100 7QW7mgk8LP8@iGakPhl1_1
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IBMDN<^B5A8YkMg>NY7M^02
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+Z3 dC:/FSM_Demo/FSM_Traffic_Light_Controller/ns_lights
+w1781758719
+8C:\FSM_Demo\FSM_Traffic_Light_Controller\ns_lights\bcd_7seg.v
+FC:\FSM_Demo\FSM_Traffic_Light_Controller\ns_lights\bcd_7seg.v
+!i122 58
+L0 14 22
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1781760379.000000
+!s107 C:\FSM_Demo\FSM_Traffic_Light_Controller\ns_lights\bcd_7seg.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:\FSM_Demo\FSM_Traffic_Light_Controller\ns_lights\bcd_7seg.v|
+!i113 1
+Z6 o-work work
+Z7 tCvgOpt 0
+vclk_div
+R0
+!i10b 1
+!s100 I:CR=DO4ZeSaAh4o4e;870
+R1
+IOA[Ol^ZDg;Vm]mm1QXCfE1
+R2
+R3
+w1781758423
+8C:\FSM_Demo\FSM_Traffic_Light_Controller\ns_lights\clk_div.v
+FC:\FSM_Demo\FSM_Traffic_Light_Controller\ns_lights\clk_div.v
+!i122 59
+L0 17 27
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:\FSM_Demo\FSM_Traffic_Light_Controller\ns_lights\clk_div.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:\FSM_Demo\FSM_Traffic_Light_Controller\ns_lights\clk_div.v|
+!i113 1
+R6
+R7
+vns_lights
+R0
+!i10b 1
+!s100 M8:`TX[EG=JNATFjnzIQ;0
+R1
+I53mN_ELbiA^R:L<JMRofd0
+R2
+R3
+w1781760377
+8C:\FSM_Demo\FSM_Traffic_Light_Controller\ns_lights\ns_lights.v
+FC:\FSM_Demo\FSM_Traffic_Light_Controller\ns_lights\ns_lights.v
+!i122 57
+L0 1 96
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:\FSM_Demo\FSM_Traffic_Light_Controller\ns_lights\ns_lights.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:\FSM_Demo\FSM_Traffic_Light_Controller\ns_lights\ns_lights.v|
+!i113 1
+R6
+R7
+vtestbench
+R0
+!i10b 1
+!s100 io`gL_>DoIgYYT9Kz57b<1
+R1
+IX5a9H]H:B4GPP>FJhjmY^0
+R2
+R3
+w1781759180
+8C:\FSM_Demo\FSM_Traffic_Light_Controller\ns_lights\testbench.v
+FC:\FSM_Demo\FSM_Traffic_Light_Controller\ns_lights\testbench.v
+!i122 60
+L0 2 38
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:\FSM_Demo\FSM_Traffic_Light_Controller\ns_lights\testbench.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:\FSM_Demo\FSM_Traffic_Light_Controller\ns_lights\testbench.v|
+!i113 1
+R6
+R7

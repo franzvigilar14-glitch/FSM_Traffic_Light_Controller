@@ -1,0 +1,2 @@
+Warning (10268): Verilog HDL information at ns_lights.v(37): always construct contains both blocking and non-blocking assignments File: C:/FSM_Demo/FSM_Traffic_Light_Controller/ns_lights.v Line: 37
+Warning (10268): Verilog HDL information at ew_lights.v(37): always construct contains both blocking and non-blocking assignments File: C:/FSM_Demo/FSM_Traffic_Light_Controller/ew_lights.v Line: 37

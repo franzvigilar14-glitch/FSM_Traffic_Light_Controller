@@ -1,0 +1,57 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/FSM_Demo/FSM_Traffic_Light_Controller/ns_lights
+vew_lights
+!s110 1781763035
+!i10b 1
+!s100 ROAEMUSBadgR`[]13@noS1
+Z0 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I?oF0`S;cclo>6l:dI]T_d2
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+Z2 dC:/FSM_Demo/FSM_Traffic_Light_Controller/ew_lights
+w1781763019
+8C:\FSM_Demo\FSM_Traffic_Light_Controller\ew_lights\ew_lights.v
+FC:\FSM_Demo\FSM_Traffic_Light_Controller\ew_lights\ew_lights.v
+!i122 8
+L0 1 92
+Z3 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z4 !s108 1781763035.000000
+!s107 C:\FSM_Demo\FSM_Traffic_Light_Controller\ew_lights\ew_lights.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:\FSM_Demo\FSM_Traffic_Light_Controller\ew_lights\ew_lights.v|
+!i113 1
+Z5 o-work work
+Z6 tCvgOpt 0
+vtestbench
+!s110 1781763036
+!i10b 1
+!s100 IaCSJ6?SI]Z9Pi@[VemH<1
+R0
+IeFLJQlhm]m2YK>2L:58J=3
+R1
+R2
+w1781761266
+8C:\FSM_Demo\FSM_Traffic_Light_Controller\ew_lights\testbench.v
+FC:\FSM_Demo\FSM_Traffic_Light_Controller\ew_lights\testbench.v
+!i122 9
+L0 2 38
+R3
+r1
+!s85 0
+31
+R4
+!s107 C:\FSM_Demo\FSM_Traffic_Light_Controller\ew_lights\testbench.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:\FSM_Demo\FSM_Traffic_Light_Controller\ew_lights\testbench.v|
+!i113 1
+R5
+R6

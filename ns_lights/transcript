@@ -1,0 +1,70 @@
+# Compile of ew_lights.v failed with 6 errors.
+# Compile of testbench.v was successful.
+# 2 compiles, 1 failed with 6 errors.
+# Compile of ew_lights.v failed with 2 errors.
+# Compile of testbench.v was successful.
+# 2 compiles, 1 failed with 2 errors.
+# Error opening C:/FSM_Demo/FSM_Traffic_Light_Controller/ew_lights/(vlog-13025) C:/FSM_Demo/FSM_Traffic_Light_Controller/ew_lights/ew_lights.v
+# Path name 'C:/FSM_Demo/FSM_Traffic_Light_Controller/ew_lights/(vlog-13025) C:/FSM_Demo/FSM_Traffic_Light_Controller/ew_lights/ew_lights.v' doesn't exist.
+# Compile of ew_lights.v was successful.
+# Compile of testbench.v was successful.
+# 2 compiles, 0 failed with no errors.
+vsim work.testbench
+# vsim work.testbench 
+# Start time: 13:45:05 on Jun 18,2026
+# Loading work.testbench
+# Loading work.ew_lights
+add wave -position insertpoint sim:/testbench/*
+run
+# Compile of ew_lights.v was successful.
+# Compile of testbench.v was successful.
+# 2 compiles, 0 failed with no errors.
+restart
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.testbench
+# Loading work.ew_lights
+run
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+restart
+run
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+run
+restart
+run
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# Compile of ew_lights.v was successful.
+# Compile of testbench.v was successful.
+# 2 compiles, 0 failed with no errors.
+restart
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.testbench
+# Loading work.ew_lights
+run
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# Compile of ew_lights.v was successful.
+# Compile of testbench.v was successful.
+# 2 compiles, 0 failed with no errors.
+restart
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.testbench
+# Loading work.ew_lights
+run
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+quit -sim
+# End time: 14:11:50 on Jun 18,2026, Elapsed time: 0:26:45
+# Errors: 0, Warnings: 1
+# reading C:/intelFPGA/20.1/modelsim_ase/win32aloem/../modelsim.ini
+# Loading project top_traffic_light
+# Compile of top_traffic_light.v was successful.
+# Compile of testbench.v was successful.
+# 2 compiles, 0 failed with no errors.

@@ -1,0 +1,156 @@
+|top_traffic_light
+ns_timer[6] << ns_timer.DB_MAX_OUTPUT_PORT_TYPE
+ns_timer[5] << ns_timer.DB_MAX_OUTPUT_PORT_TYPE
+ns_timer[4] << ns_timer.DB_MAX_OUTPUT_PORT_TYPE
+ns_timer[3] << ns_timer.DB_MAX_OUTPUT_PORT_TYPE
+ns_timer[2] << ns_timer.DB_MAX_OUTPUT_PORT_TYPE
+ns_timer[1] << ns_timer.DB_MAX_OUTPUT_PORT_TYPE
+ns_timer[0] << ns_timer.DB_MAX_OUTPUT_PORT_TYPE
+ns_lights[0] << ns_lights:ns_lights_inst.ns_lights
+ns_lights[1] << ns_lights:ns_lights_inst.ns_lights
+ns_lights[2] << ns_lights:ns_lights_inst.ns_lights
+ns_lights[3] << ns_lights:ns_lights_inst.ns_lights
+ns_lights[4] << ns_lights:ns_lights_inst.ns_lights
+ew_timer[6] << ew_timer.DB_MAX_OUTPUT_PORT_TYPE
+ew_timer[5] << ew_timer.DB_MAX_OUTPUT_PORT_TYPE
+ew_timer[4] << ew_timer.DB_MAX_OUTPUT_PORT_TYPE
+ew_timer[3] << ew_timer.DB_MAX_OUTPUT_PORT_TYPE
+ew_timer[2] << ew_timer.DB_MAX_OUTPUT_PORT_TYPE
+ew_timer[1] << ew_timer.DB_MAX_OUTPUT_PORT_TYPE
+ew_timer[0] << ew_timer.DB_MAX_OUTPUT_PORT_TYPE
+ew_lights[0] << ew_lights:ew_lights_inst.ew_lights
+ew_lights[1] << ew_lights:ew_lights_inst.ew_lights
+ew_lights[2] << ew_lights:ew_lights_inst.ew_lights
+ew_lights[3] << ew_lights:ew_lights_inst.ew_lights
+ew_lights[4] << ew_lights:ew_lights_inst.ew_lights
+clk_in => clk_in.IN1
+rst => rst.IN2
+ovr => ovr.IN2
+en => en.IN2
+
+
+|top_traffic_light|ns_lights:ns_lights_inst
+en => always1.IN0
+ovr => ns_lights.OUTPUTSELECT
+ovr => ns_lights.OUTPUTSELECT
+ovr => ns_lights.OUTPUTSELECT
+ovr => ns_lights.OUTPUTSELECT
+ovr => ns_lights.OUTPUTSELECT
+ovr => always1.IN1
+rst => ns_timer[0].PRESET
+rst => ns_timer[1].PRESET
+rst => ns_timer[2].PRESET
+rst => ns_timer[3].ACLR
+rst => pre~3.DATAIN
+clk => ns_timer[0].CLK
+clk => ns_timer[1].CLK
+clk => ns_timer[2].CLK
+clk => ns_timer[3].CLK
+clk => pre~1.DATAIN
+ns_lights[0] <= ns_lights.DB_MAX_OUTPUT_PORT_TYPE
+ns_lights[1] <= ns_lights.DB_MAX_OUTPUT_PORT_TYPE
+ns_lights[2] <= ns_lights.DB_MAX_OUTPUT_PORT_TYPE
+ns_lights[3] <= ns_lights.DB_MAX_OUTPUT_PORT_TYPE
+ns_lights[4] <= ns_lights.DB_MAX_OUTPUT_PORT_TYPE
+ns_dig[0] <= ns_timer[0].DB_MAX_OUTPUT_PORT_TYPE
+ns_dig[1] <= ns_timer[1].DB_MAX_OUTPUT_PORT_TYPE
+ns_dig[2] <= ns_timer[2].DB_MAX_OUTPUT_PORT_TYPE
+ns_dig[3] <= ns_timer[3].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|top_traffic_light|ew_lights:ew_lights_inst
+en => always1.IN0
+ovr => ew_lights.OUTPUTSELECT
+ovr => ew_lights.OUTPUTSELECT
+ovr => ew_lights.OUTPUTSELECT
+ovr => ew_lights.OUTPUTSELECT
+ovr => ew_lights.OUTPUTSELECT
+ovr => always1.IN1
+rst => ew_timer[0].PRESET
+rst => ew_timer[1].ACLR
+rst => ew_timer[2].ACLR
+rst => ew_timer[3].PRESET
+rst => pre~3.DATAIN
+clk => ew_timer[0].CLK
+clk => ew_timer[1].CLK
+clk => ew_timer[2].CLK
+clk => ew_timer[3].CLK
+clk => pre~1.DATAIN
+ew_lights[0] <= ew_lights.DB_MAX_OUTPUT_PORT_TYPE
+ew_lights[1] <= ew_lights.DB_MAX_OUTPUT_PORT_TYPE
+ew_lights[2] <= ew_lights.DB_MAX_OUTPUT_PORT_TYPE
+ew_lights[3] <= ew_lights.DB_MAX_OUTPUT_PORT_TYPE
+ew_lights[4] <= ew_lights.DB_MAX_OUTPUT_PORT_TYPE
+ew_dig[0] <= ew_timer[0].DB_MAX_OUTPUT_PORT_TYPE
+ew_dig[1] <= ew_timer[1].DB_MAX_OUTPUT_PORT_TYPE
+ew_dig[2] <= ew_timer[2].DB_MAX_OUTPUT_PORT_TYPE
+ew_dig[3] <= ew_timer[3].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|top_traffic_light|bcd_7seg:north_south
+leds[6] <= WideOr6.DB_MAX_OUTPUT_PORT_TYPE
+leds[5] <= WideOr5.DB_MAX_OUTPUT_PORT_TYPE
+leds[4] <= WideOr4.DB_MAX_OUTPUT_PORT_TYPE
+leds[3] <= WideOr3.DB_MAX_OUTPUT_PORT_TYPE
+leds[2] <= WideOr2.DB_MAX_OUTPUT_PORT_TYPE
+leds[1] <= WideOr1.DB_MAX_OUTPUT_PORT_TYPE
+leds[0] <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+bcd[0] => Decoder0.IN3
+bcd[1] => Decoder0.IN2
+bcd[2] => Decoder0.IN1
+bcd[3] => Decoder0.IN0
+
+
+|top_traffic_light|bcd_7seg:east_west
+leds[6] <= WideOr6.DB_MAX_OUTPUT_PORT_TYPE
+leds[5] <= WideOr5.DB_MAX_OUTPUT_PORT_TYPE
+leds[4] <= WideOr4.DB_MAX_OUTPUT_PORT_TYPE
+leds[3] <= WideOr3.DB_MAX_OUTPUT_PORT_TYPE
+leds[2] <= WideOr2.DB_MAX_OUTPUT_PORT_TYPE
+leds[1] <= WideOr1.DB_MAX_OUTPUT_PORT_TYPE
+leds[0] <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+bcd[0] => Decoder0.IN3
+bcd[1] => Decoder0.IN2
+bcd[2] => Decoder0.IN1
+bcd[3] => Decoder0.IN0
+
+
+|top_traffic_light|clk_div:clk_div_ins
+clk_out <= clk_out~reg0.DB_MAX_OUTPUT_PORT_TYPE
+clk_led <= clk_led~reg0.DB_MAX_OUTPUT_PORT_TYPE
+clk_in => tick_cnt[0].CLK
+clk_in => tick_cnt[1].CLK
+clk_in => tick_cnt[2].CLK
+clk_in => tick_cnt[3].CLK
+clk_in => tick_cnt[4].CLK
+clk_in => tick_cnt[5].CLK
+clk_in => tick_cnt[6].CLK
+clk_in => tick_cnt[7].CLK
+clk_in => tick_cnt[8].CLK
+clk_in => tick_cnt[9].CLK
+clk_in => tick_cnt[10].CLK
+clk_in => tick_cnt[11].CLK
+clk_in => tick_cnt[12].CLK
+clk_in => tick_cnt[13].CLK
+clk_in => tick_cnt[14].CLK
+clk_in => tick_cnt[15].CLK
+clk_in => tick_cnt[16].CLK
+clk_in => tick_cnt[17].CLK
+clk_in => tick_cnt[18].CLK
+clk_in => tick_cnt[19].CLK
+clk_in => tick_cnt[20].CLK
+clk_in => tick_cnt[21].CLK
+clk_in => tick_cnt[22].CLK
+clk_in => tick_cnt[23].CLK
+clk_in => tick_cnt[24].CLK
+clk_in => tick_cnt[25].CLK
+clk_in => tick_cnt[26].CLK
+clk_in => tick_cnt[27].CLK
+clk_in => tick_cnt[28].CLK
+clk_in => tick_cnt[29].CLK
+clk_in => tick_cnt[30].CLK
+clk_in => tick_cnt[31].CLK
+clk_in => clk_led~reg0.CLK
+clk_in => clk_out~reg0.CLK
+
+

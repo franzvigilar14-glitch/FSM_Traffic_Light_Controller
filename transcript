@@ -1,0 +1,169 @@
+# Compile of top_traffic_light.v was successful.
+# Compile of testbench.v was successful.
+# Compile of bcd_7seg.v was successful.
+# Compile of clk_div.v was successful.
+# Compile of ew_lights.v was successful.
+# Compile of ns_lights.v was successful.
+# 6 compiles, 0 failed with no errors.
+# Compile of top_traffic_light.v was successful.
+# Compile of testbench.v was successful.
+# Compile of bcd_7seg.v was successful.
+# Compile of clk_div.v was successful.
+# Compile of ew_lights.v was successful.
+# Compile of ns_lights.v was successful.
+# 6 compiles, 0 failed with no errors.
+# Compile of top_traffic_light.v was successful.
+# Compile of testbench.v was successful.
+# Compile of bcd_7seg.v was successful.
+# Compile of clk_div.v was successful.
+# Compile of ew_lights.v was successful.
+# Compile of ns_lights.v was successful.
+# 6 compiles, 0 failed with no errors.
+vsim work.testbench
+# vsim work.testbench 
+# Start time: 17:37:16 on Jun 18,2026
+# Loading work.testbench
+# Loading work.top_traffic_light
+# Loading work.ns_lights
+# Loading work.ew_lights
+# Loading work.bcd_7seg
+# Loading work.clk_div
+# ** Error: (vsim-3063) Port 'ew_dig' not found in the connected module (8th connection).
+#    Time: 0 ps  Iteration: 0  Instance: /testbench/dut File: C:/FSM_Demo/FSM_Traffic_Light_Controller/testbench.v Line: 14
+# Error loading design
+# End time: 17:37:18 on Jun 18,2026, Elapsed time: 0:00:02
+# Errors: 1, Warnings: 6
+# Compile of top_traffic_light.v was successful.
+# Compile of testbench.v was successful.
+# Compile of bcd_7seg.v was successful.
+# Compile of clk_div.v was successful.
+# Compile of ew_lights.v was successful.
+# Compile of ns_lights.v was successful.
+# 6 compiles, 0 failed with no errors.
+vsim work.testbench
+# vsim work.testbench 
+# Start time: 17:38:07 on Jun 18,2026
+# Loading work.testbench
+# Loading work.top_traffic_light
+# Loading work.ns_lights
+# Loading work.ew_lights
+# Loading work.bcd_7seg
+# Loading work.clk_div
+# WARNING: No extended dataflow license exists
+add wave -position insertpoint sim:/testbench/*
+run
+restart
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+run
+run
+restart
+run
+# Compile of top_traffic_light.v was successful.
+# Compile of testbench.v was successful.
+# Compile of bcd_7seg.v was successful.
+# Compile of clk_div.v was successful.
+# Compile of ew_lights.v was successful.
+# Compile of ns_lights.v was successful.
+# 6 compiles, 0 failed with no errors.
+restart
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.testbench
+# Loading work.top_traffic_light
+# Loading work.ns_lights
+# Loading work.ew_lights
+# Loading work.bcd_7seg
+# Loading work.clk_div
+run
+# Compile of top_traffic_light.v was successful.
+# Compile of testbench.v was successful.
+# Compile of bcd_7seg.v was successful.
+# Compile of clk_div.v was successful.
+# Compile of ew_lights.v was successful.
+# Compile of ns_lights.v was successful.
+# 6 compiles, 0 failed with no errors.
+restart
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.testbench
+# Loading work.top_traffic_light
+# Loading work.ns_lights
+# Loading work.ew_lights
+# Loading work.bcd_7seg
+# Loading work.clk_div
+run
+# Compile of top_traffic_light.v was successful.
+# Compile of testbench.v was successful.
+# Compile of bcd_7seg.v was successful.
+# Compile of clk_div.v was successful.
+# Compile of ew_lights.v was successful.
+# Compile of ns_lights.v was successful.
+# 6 compiles, 0 failed with no errors.
+restart
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.testbench
+# Loading work.top_traffic_light
+# Loading work.ns_lights
+# Loading work.ew_lights
+# Loading work.bcd_7seg
+# Loading work.clk_div
+run
+# Compile of top_traffic_light.v was successful.
+# Compile of testbench.v was successful.
+# Compile of bcd_7seg.v was successful.
+# Compile of clk_div.v was successful.
+# Compile of ew_lights.v was successful.
+# Compile of ns_lights.v was successful.
+# 6 compiles, 0 failed with no errors.
+restart
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.testbench
+# Loading work.top_traffic_light
+# Loading work.ns_lights
+# Loading work.ew_lights
+# Loading work.bcd_7seg
+# Loading work.clk_div
+run
+# Compile of top_traffic_light.v was successful.
+# Compile of testbench.v was successful.
+# Compile of bcd_7seg.v was successful.
+# Compile of clk_div.v was successful.
+# Compile of ew_lights.v was successful.
+# Compile of ns_lights.v was successful.
+# 6 compiles, 0 failed with no errors.
+restart
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.testbench
+# Loading work.top_traffic_light
+# Loading work.ns_lights
+# Loading work.ew_lights
+# Loading work.bcd_7seg
+# Loading work.clk_div
+run
+# Compile of top_traffic_light.v was successful.
+# Compile of testbench.v was successful.
+# Compile of bcd_7seg.v was successful.
+restart
+# Loading work.testbench
+# Loading work.top_traffic_light
+# Loading work.bcd_7seg
+# Loading work.clk_div
+# Compile of clk_div.v was successful.
+# Compile of ew_lights.v was successful.
+# Compile of ns_lights.v was successful.
+# 6 compiles, 0 failed with no errors.
+# Compile of top_traffic_light.v was successful.
+# Compile of testbench.v was successful.
+# Compile of bcd_7seg.v was successful.
+# Compile of clk_div.v was successful.
+# Compile of ew_lights.v was successful.
+# Compile of ns_lights.v was successful.
+# 6 compiles, 0 failed with no errors.
+run
+# Compile of top_traffic_light.v was successful.
+# Compile of testbench.v was successful.
+# Compile of bcd_7seg.v was successful.
+# Compile of clk_div.v was successful.
+# Compile of ew_lights.v was successful.
+# Compile of ns_lights.v was successful.
+# 6 compiles, 0 failed with no errors.
+# End time: 19:03:38 on Jun 18,2026, Elapsed time: 1:25:31
+# Errors: 0, Warnings: 4
